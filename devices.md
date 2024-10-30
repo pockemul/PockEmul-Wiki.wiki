@@ -58,7 +58,7 @@
 * [[CE-140F|CE140F]]
 * [[CE-152| CE152]]
 * [[CE-127R| CE127R]]
-* [[
+
 * [[CE-201M|CE201M]]
 * [[CE-202M|CE202M]]
 * [[CE-203M|CE203M]]
@@ -68,7 +68,7 @@
 * [[CE-2H16M|CE2H16M]]
 * [[CE-2H32M|CE2H32M]]
 * [[CE-2H64M|CE2H64M]]
-* [[
+
 * [[CE-150| CE150]]
 * [[CE-153| CE153]]
 * [[CE-15X| CE15X]]
@@ -89,6 +89,33 @@
 
 # CASIO
 
+* [[FX-8000G|FX8000G]]
+* [[PB-1000|PB1000]]
+* [[PB-1000C|PB1000C]]
+* [[PB-2000C|PB2000]]
+* [[AI-1000|AI1000]]
+* [[FX-870P|FX870P]]
+* [[VX-4|VX4]]
+* [[VX-3|VX3]]
+* [[FX-890P|FX890P]]
+* [[Z-1|Z1]]
+* [[Z-1GR|Z1GR]]
+* [[FP-200|FP200]]
+* [[FP-200 Jap|FP200JP]]
+* [[FP-210KB|FP210KB]]
+* [[FP-1011PL|FP1011PL]]
+* [[FX-9000P|FX9000P]]
+## Extensions
+* [[FA-80|FA80]]
+* [[MD-100|MD100]]
+* [[MD-120|MD120]]
+* [[FA-7|FA7]]
+* [[FP-100|FP100]]
+* [[FP-10|FP10]]
+* [[FP-40 (SB-42)|FP40_SB42]]
+* [[FP-40|FP40]]
+* [[FP-40 (SB-44)|FP40_SB44]]
+
 # HP
 
 # TI
@@ -101,49 +128,6 @@
 
 
 
-Casio FX-8000G|FX8000G]]
-#endif
-#ifdef P_CASIO_PB1000
-Casio PB-1000|PB1000]]
-Casio PB-1000C|PB1000C]]
-#endif
-#ifdef P_CASIO_PB2000
-Casio PB-2000C|PB2000]]
-Casio AI-1000|AI1000]]
-#endif
-#ifdef P_CASIO_FX870P
-Casio FX-870P|FX870P]]
-Casio VX-4|VX4]]
-Casio VX-3|VX3]]
-#endif
-#ifdef P_CASIO_Z1
-Casio FX-890P|FX890P]]
-Casio Z-1|Z1]]
-Casio Z-1GR|Z1GR]]
-#endif
-#ifdef P_CASIO_FP200
-Casio FP-200|FP200]]
-Casio FP-200 Jap|FP200JP]]
-Casio FP-210KB|FP210KB]]
-Casio FP-1011PL|FP1011PL]]
-#endif
-#ifdef P_CASIO_FX9000P
-Casio FX-9000P|FX9000P]]
-#endif
-#ifdef P_CASIO_EXT
-#BRAND#CASIO|0]]
-Casio FA-80|FA80]]
-Casio MD-100|MD100]]
-Casio MD-120|MD120]]
-Casio FA-7|FA7]]
-Casio FP-100|FP100]]
-Casio FP-10|FP10]]
-Casio FP-40 (SB-42)|FP40_SB42]]
-Casio FP-40|FP40]]
-Casio FP-40 (SB-44)|FP40_SB44]]
-#endif
-
-#BRAND#OTHER|0]]
 
 #ifdef P_PC2001
 Nec PC-2001|PC2001]]
