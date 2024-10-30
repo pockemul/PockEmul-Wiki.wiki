@@ -1,4 +1,5 @@
 Welcome to the PockEmul-Wiki wiki!
 
-* [[ALL CPU|CPU]]
-* [[Installations|Installation]]
+* [[ALL emulated models|devices]]
+* [[ALL emulated CPU|CPU]]
+* [[ ]]
