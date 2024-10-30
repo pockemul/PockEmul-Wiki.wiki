@@ -1,6 +1,92 @@
 # SHARP
+## PC-12xx Serie
 * [[PC-1211|PC1211]]
 * [[PC-1251|PC1251]]
+* [[PC-1245|PC1245]]
+* [[MC-2200|MC2200]]
+* [[PC-1250|PC1250]]
+* [[Tandy PC-3|TandyPC3]]
+* [[PC-1251|PC1251]]
+* [[Tandy PC-3 (4Ko)|TandyPC3EXT]]
+* [[PC-1253|PC1253]]
+* [[PC-1255|PC1255]]
+* [[PC-1251H|PC1251H]]
+* [[PC-1260|PC1260]]
+* [[PC-1261|PC1261]]
+* [[PC-1262|PC1262]]
+* [[PC-1280|PC1280]]
+* [[PC-1280 Jap|PC1280JP]]
+
+## PC-13xx Serie
+* [[PC-1350|PC1350]]
+* [[PC-1360|PC1360]]
+* [[PC-2500|PC2500]]
+
+## PC-14xx Serie
+* [[PC-1401|PC1401]]
+* [[PC-1402|PC1402]]
+* [[PC-1403|PC1403]]
+* [[PC-1403H|PC1403H]]
+* [[PC-1421|PC1421]]
+* [[PC-1425|PC1425]]
+* [[PC-1425J|PC1425J]]
+* [[PC-1450|PC1450]]
+* [[PC-1450J|PC1450J]]
+* [[PC-1475|PC1475]]
+* [[PC-1475J|PC1475J]]
+
+## PC-15xx Serie
+* [[PC-1500|PC1500]]
+* [[PC-1500D|PC1500D]]
+* [[PC-1500A|PC1500A]]
+* [[PC-1501|PC1501]]
+* [[Tandy PC-2|TandyPC2]]
+* [[PC-1600|PC1600]]
+
+## Extensions
+* [[CE-1600P|CE1600P]]
+* [[CE-1600F|CE1600F]]
+* [[CE-122|CE122]]
+* [[CE-125|CE125]]
+* [[MP-220|MP220]]
+* [[CE-120P|CE120P]]
+* [[CE-126P|CE126P]]
+* [[CE-123P|CE123P]]
+* [[CE-129P|CE129P]]
+* [[CE-140P|CE140P]]
+* [[26-3591|TANDY263591]]
+* [[CE-140F|CE140F]]
+* [[CE-152| CE152]]
+* [[CE-127R| CE127R]]
+* [[
+* [[CE-201M|CE201M]]
+* [[CE-202M|CE202M]]
+* [[CE-203M|CE203M]]
+* [[CE-210M|CE210M]]
+* [[CE-211M|CE211M]]
+* [[CE-212M|CE212M]]
+* [[CE-2H16M|CE2H16M]]
+* [[CE-2H32M|CE2H32M]]
+* [[CE-2H64M|CE2H64M]]
+* [[
+* [[CE-150| CE150]]
+* [[CE-153| CE153]]
+* [[CE-15X| CE15X]]
+* [[CE-151|CE151]]
+* [[CE-155|CE155]]
+* [[CE-160|CE160]]
+* [[CE-163|CE163]]
+* [[CE-162E| CE162E]]
+* [[CE-1560| CE1560]]
+* [[PC-E500|E500]]
+* [[PC-E500JP|E500JP]]
+* [[PC-E500-BL|E500BL]]
+* [[PC-E500S|E500S]]
+* [[PC-E550|E550]]
+* [[PC-U6000|U6000]]
+* [[PC-G850V|G850V]]
+* [[PC-E220|E220]]
+
 # CASIO
 
 # HP
@@ -10,3 +96,186 @@
 # Others
 * [[Canon X-07|X07]]
 * [[Panasonic HHC|HHC]]
+
+
+
+
+
+Casio FX-8000G|FX8000G]]
+#endif
+#ifdef P_CASIO_PB1000
+Casio PB-1000|PB1000]]
+Casio PB-1000C|PB1000C]]
+#endif
+#ifdef P_CASIO_PB2000
+Casio PB-2000C|PB2000]]
+Casio AI-1000|AI1000]]
+#endif
+#ifdef P_CASIO_FX870P
+Casio FX-870P|FX870P]]
+Casio VX-4|VX4]]
+Casio VX-3|VX3]]
+#endif
+#ifdef P_CASIO_Z1
+Casio FX-890P|FX890P]]
+Casio Z-1|Z1]]
+Casio Z-1GR|Z1GR]]
+#endif
+#ifdef P_CASIO_FP200
+Casio FP-200|FP200]]
+Casio FP-200 Jap|FP200JP]]
+Casio FP-210KB|FP210KB]]
+Casio FP-1011PL|FP1011PL]]
+#endif
+#ifdef P_CASIO_FX9000P
+Casio FX-9000P|FX9000P]]
+#endif
+#ifdef P_CASIO_EXT
+#BRAND#CASIO|0]]
+Casio FA-80|FA80]]
+Casio MD-100|MD100]]
+Casio MD-120|MD120]]
+Casio FA-7|FA7]]
+Casio FP-100|FP100]]
+Casio FP-10|FP10]]
+Casio FP-40 (SB-42)|FP40_SB42]]
+Casio FP-40|FP40]]
+Casio FP-40 (SB-44)|FP40_SB44]]
+#endif
+
+#BRAND#OTHER|0]]
+
+#ifdef P_PC2001
+Nec PC-2001|PC2001]]
+Nec PC-2021|PC2021]]
+Nec PC-2081|PC2081]]
+#endif
+
+#ifdef P_LBC1100
+General LBC-1100|LBC1100]]
+General CL-1000|CL1000]]
+#endif
+
+#ifdef P_TPC8300
+SANCO TPC-8300|TPC8300]]
+SANCO TP-83|TP83]]
+#endif
+#ifdef P_JR800
+#BRAND#OTHER|0]]
+JR-800| JR800]]
+JR-P20| JRP20]]
+#endif
+
+#ifdef P_PANASONIC
+#BRAND#OTHER|0]]
+Panasonic HHC RL-H1000|RLH1800]]
+Panasonic HHC RL-H1800|RLH1800]]
+Panasonic RL-P3001 RS-232C|RLP3001]]
+Panasonic RL-P4002 Modem|RLP4002]]
+Panasonic RL-P6001|RLP6001]]
+Panasonic RL-P9001 4Ko|RLP9001]]
+Panasonic RL-P9001|RLP9001]]
+Panasonic RL-P9002 8Ko|RLP9002]]
+Panasonic RL-P9003 16Ko|RLP9003]]
+Panasonic RL-P9003R 16Ko ROM Simulator|RLP9003R]]
+Panasonic RL-P9004 32Ko|RLP9004]]
+Panasonic RL-P9005 128Ko|RLP9005]]
+Panasonic RL-P9006 EPROM Expander|RLP9006]]
+Panasonic RL-P1002|RLP1002]]
+Panasonic RL-P2001|RLP2001]]
+Panasonic RL-P1004A|RLP1004A]]
+Panasonic RL-P1005|RLP1005]]
+#endif
+
+#ifdef P_HP_HP35
+HP-35|HP35]]
+#endif
+
+#ifdef P_HP_HP41
+HP-41|HP41]]
+#endif
+#ifdef P_HP_HP48
+HP-48GX|HP48GX]]
+HP82240B|HP82240B]]
+#endif
+#ifdef P_HP_HP71
+HP-71B|HP71B]]
+#endif
+#ifdef P_HP_ALL
+#BRAND#HEWLETT-PACKARD|0]]
+HP-15C|HP15]]
+HP-11C|HP11]]
+HP-12C|HP12]]
+HP-16C|HP16]]
+HP82143A|HP82143A]]
+#endif
+
+
+#ifdef P_TI_TI42
+#BRAND#TEXAS INSTRUMENTS|0]]
+TI-42|TI42]]
+#endif
+
+#ifdef P_TI_TI57
+#BRAND#TEXAS INSTRUMENTS|0]]
+TI-57|TI57]]
+#endif
+
+#ifdef P_TI_TI55
+#BRAND#TEXAS INSTRUMENTS|0]]
+TI-55|TI55]]
+#endif
+
+#ifdef P_TI_TI58C
+#BRAND#TEXAS INSTRUMENTS|0]]
+TI-58C|TI58C]]
+#endif
+#ifdef P_TI_TI59
+#BRAND#TEXAS INSTRUMENTS|0]]
+TI-59|TI59]]
+TI-59C|TI59C]]
+#endif
+#ifdef P_TI_TI74
+#BRAND#TEXAS INSTRUMENTS|0]]
+TI-74| TI74]]
+#endif
+#ifdef P_TI_TI95
+#BRAND#TEXAS INSTRUMENTS|0]]
+TI-95| TI95]]
+#endif
+#ifdef P_TI_CC40
+#BRAND#TEXAS INSTRUMENTS|0]]
+CC-40| CC40]]
+#endif
+#ifdef P_TI_PC100
+#BRAND#TEXAS INSTRUMENTS|0]]
+PC-100|PC100]]
+#endif
+
+#ifdef P_HX20
+#BRAND#OTHER|0]]
+HX-20| HX20]]
+//Epson H20RC| HX20RC]]
+#endif
+#ifdef P_X07
+#BRAND#OTHER|0]]
+Canon X-07|X07]]
+Canon X-07 Jap|X07JP]]
+Canon X-710|X710]]
+#endif
+
+#ifdef P_MK85
+#BRAND#OTHER|0]]
+MK-85|MK85]]
+MK-85M|MK85M]]
+Casio PB-100|PB100]]
+Casio PB-300|PB300]]
+Casio FP-12|FP12]]
+#endif
+
+#ifdef P_MPF1
+#BRAND#OTHER|0]]
+MPF-I|MPF1]]
+MPF-IB|MPF1B]]
+MPF-IP|MPF1P]]
+#endif
