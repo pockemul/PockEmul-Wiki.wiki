@@ -117,149 +117,68 @@
 * [[FP-40 (SB-44)]]
 
 # HP
-
+* [[HP-35]]
+* [[HP-41]]
+* [[HP-48GX]]
+* [[HP82240B]]
+* [[HP-71B]]
+* [[HP-15C]]
+* [[HP-11C]]
+* [[HP-12C]]
+* [[HP-16C]]
+* [[HP82143A]]
 # TI
+* [[TI-42]]
+* [[TI-57]]
+* [[TI-55]]
+* [[TI-58C]]
+* [[TI-59]]
+* [[TI-59C]]
+* [[TI-74]]
+* [[TI-95]]
+* [[CC-40]]
+* [[PC-100]]
+
+#PANASONIC
+* [[HHC RL-H1000]]
+* [[HHC RL-H1800]]
+* [[RL-P3001 RS-232C]]
+* [[RL-P4002 Modem]]
+* [[RL-P6001]]
+* [[RL-P9001 4Ko]]
+* [[RL-P9001]]
+* [[RL-P9002 8Ko]]
+* [[RL-P9003 16Ko]]
+* [[RL-P9003R 16Ko ROM Simulator]]
+* [[RL-P9004 32Ko]]
+* [[RL-P9005 128Ko]]
+* [[RL-P9006 EPROM Expander]]
+* [[RL-P1002]]
+* [[RL-P2001]]
+* [[RL-P1004A]]
+* [[RL-P1005]]
 
 # Others
 * [[Canon X-07]]
 * [[Panasonic HHC]]
-
-
-
-
-
-
-#ifdef P_PC2001
-Nec PC-2001]]
-Nec PC-2021]]
-Nec PC-2081]]
-#endif
-
-#ifdef P_LBC1100
-General LBC-1100]]
-General CL-1000]]
-#endif
-
-#ifdef P_TPC8300
-SANCO TPC-8300]]
-SANCO TP-83]]
-#endif
-#ifdef P_JR800
-#BRAND#OTHER]]
-JR-800]]
-JR-P20]]
-#endif
-
-#ifdef P_PANASONIC
-#BRAND#OTHER]]
-Panasonic HHC RL-H1000]]
-Panasonic HHC RL-H1800]]
-Panasonic RL-P3001 RS-232C]]
-Panasonic RL-P4002 Modem]]
-Panasonic RL-P6001]]
-Panasonic RL-P9001 4Ko]]
-Panasonic RL-P9001]]
-Panasonic RL-P9002 8Ko]]
-Panasonic RL-P9003 16Ko]]
-Panasonic RL-P9003R 16Ko ROM Simulator]]
-Panasonic RL-P9004 32Ko]]
-Panasonic RL-P9005 128Ko]]
-Panasonic RL-P9006 EPROM Expander]]
-Panasonic RL-P1002]]
-Panasonic RL-P2001]]
-Panasonic RL-P1004A]]
-Panasonic RL-P1005]]
-#endif
-
-#ifdef P_HP_HP35
-HP-35]]
-#endif
-
-#ifdef P_HP_HP41
-HP-41]]
-#endif
-#ifdef P_HP_HP48
-HP-48GX]]
-HP82240B]]
-#endif
-#ifdef P_HP_HP71
-HP-71B]]
-#endif
-#ifdef P_HP_ALL
-#BRAND#HEWLETT-PACKARD]]
-HP-15C]]
-HP-11C]]
-HP-12C]]
-HP-16C]]
-HP82143A]]
-#endif
-
-
-#ifdef P_TI_TI42
-#BRAND#TEXAS INSTRUMENTS]]
-TI-42]]
-#endif
-
-#ifdef P_TI_TI57
-#BRAND#TEXAS INSTRUMENTS]]
-TI-57]]
-#endif
-
-#ifdef P_TI_TI55
-#BRAND#TEXAS INSTRUMENTS]]
-TI-55]]
-#endif
-
-#ifdef P_TI_TI58C
-#BRAND#TEXAS INSTRUMENTS]]
-TI-58C]]
-#endif
-#ifdef P_TI_TI59
-#BRAND#TEXAS INSTRUMENTS]]
-TI-59]]
-TI-59C]]
-#endif
-#ifdef P_TI_TI74
-#BRAND#TEXAS INSTRUMENTS]]
-TI-74]]
-#endif
-#ifdef P_TI_TI95
-#BRAND#TEXAS INSTRUMENTS]]
-TI-95]]
-#endif
-#ifdef P_TI_CC40
-#BRAND#TEXAS INSTRUMENTS]]
-CC-40]]
-#endif
-#ifdef P_TI_PC100
-#BRAND#TEXAS INSTRUMENTS]]
-PC-100]]
-#endif
-
-#ifdef P_HX20
-#BRAND#OTHER]]
-HX-20]]
-//Epson H20RC]]
-#endif
-#ifdef P_X07
-#BRAND#OTHER]]
-Canon X-07]]
-Canon X-07 Jap]]
-Canon X-710]]
-#endif
-
-#ifdef P_MK85
-#BRAND#OTHER]]
-MK-85]]
-MK-85M]]
-Casio PB-100]]
-Casio PB-300]]
-Casio FP-12]]
-#endif
-
-#ifdef P_MPF1
-#BRAND#OTHER]]
-MPF-I]]
-MPF-IB]]
-MPF-IP]]
-#endif
+* [[Nec PC-2001]]
+* [[Nec PC-2021]]
+* [[Nec PC-2081]]
+* [[General LBC-1100]]
+* [[General CL-1000]]
+* [[SANCO TPC-8300]]
+* [[SANCO TP-83]]
+* [[JR-800]]
+* [[JR-P20]]
+* [[HX-20]]
+* [[Canon X-07]]
+* [[Canon X-07 Jap]]
+* [[Canon X-710]]
+* [[MK-85]]
+* [[MK-85M]]
+* [[Casio PB-100]]
+* [[Casio PB-300]]
+* [[Casio FP-12]]
+* [[MPF-I]]
+* [[MPF-IB]]
+* [[MPF-IP]]
