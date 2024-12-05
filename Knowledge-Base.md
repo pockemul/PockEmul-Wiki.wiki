@@ -1,2 +1,2 @@
 # Interesting article to read
-* https://www.qt.io/blog/qt-quick-multilingual-app-creation
+* [Creating a Qt Quick Multilingual App](https://www.qt.io/blog/qt-quick-multilingual-app-creation)
