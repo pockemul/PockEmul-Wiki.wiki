@@ -176,6 +176,7 @@
 * [[Canon X-710]]
 * [[MK-85]]
 * [[MK-85M]]
+* [[MK-90]]
 * [[Casio PB-100]]
 * [[Casio PB-300]]
 * [[Casio FP-12]]
