@@ -1,4 +1,4 @@
-Template
+[[Template Device Page]]
 
 # SHARP
 ## PC-12xx Serie
